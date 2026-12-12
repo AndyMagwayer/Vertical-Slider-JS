@@ -1,3 +1,13 @@
+# Vertical Carousel
+
+A CSS-led vertical carousel of cards with separate icon and body areas.
+
+Watch consecutive cards pass through the center of the carousel. The visible implementation is a carousel demo, not the JavaScript data-types example mentioned in the older banner.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
+## Previous project notes
+
 # [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7E91F&width=435&lines=This+is+Data+Types+in+JavaScript)](https://git.io/typing-svg)
 
 deploy:https://eight-data-types-js-maga.netlify.app/
