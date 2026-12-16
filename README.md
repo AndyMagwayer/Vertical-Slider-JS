@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## How to add or remove a slide
+
+[main.css](main.css) uses a 27-second animation with staggered three-second delays. The delays use `:nth-child()`, not a count of slides; the logo in [index.html](index.html) is also a child, so moving it shifts those matches. Recheck both the numbered delays and `:last-child` after rearranging the carousel.
