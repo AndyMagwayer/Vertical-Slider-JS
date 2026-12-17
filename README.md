@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Make a static fallback for reduced motion
+
+The slide motion is an infinite CSS animation, with no pause control in the entry page. For a reduced-motion version, first take the slides out of their overlapping animation layout, then switch off the animation and make each line visible. Turning off only the keyframes does not establish a readable static order.
