@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Where the active row gets its emphasis
+
+The carousel keyframes do more than move a row. They also give the centered row full size and opacity, with smaller, dimmer neighbors. If rewriting the motion, verify position, scale and legibility at the center together rather than treating opacity as an unrelated effect.
