@@ -36,3 +36,17 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+
+## Type examples to try in the browser console
+
+The cards in [index.html](index.html) are static HTML; they do not evaluate their examples. Use the console to check the JavaScript types separately:
+
+```js
+typeof 9007199254740993n // 'bigint'
+typeof null              // 'object' (historic JavaScript behavior)
+typeof Symbol('id')      // 'symbol'
+Symbol('id') === Symbol('id') // false
+```
+
+The `n` suffix matters: an ordinary Number literal may lose integer precision above `Number.MAX_SAFE_INTEGER`. Do not infer that `null` is an object value from the legacy `typeof` result.
