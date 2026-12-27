@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Test longer content at narrow widths
+
+The icon is a non-shrinking 90px flex item with a negative 45px right margin, while the text area has 70px left padding in [main.css](main.css). Try a long wrapped card title at 320px and large text: the icon should not cover the text, and the row should fit without obscuring adjacent cards. If it does not, consider the icon overlap and body padding as a pair instead of reducing headline font size.
