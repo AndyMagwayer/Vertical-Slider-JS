@@ -36,3 +36,8 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+
+## Verify animation indexing against non-card children
+
+The carousel in [index.html](index.html) begins with a logo `<img>` before the nine card elements. [main.css](main.css) assigns delays with `.carousel__item:nth-child(...)`, which counts every element child, not just cards. The logo shifts the index, so inspect computed `animation-delay` on every card over a 27-second cycle before adding another item. A separate logo wrapper or explicit card-index custom properties would make the timing independent of decorative siblings.
