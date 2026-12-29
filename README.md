@@ -36,3 +36,8 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+
+## Check unequal card heights during a handoff
+
+The vertical keyframes in [main.css](main.css) translate each card by its own height (`translateY(100%)` or `-100%`). The Object card has longer content than the short Number example in [index.html](index.html). When changing the text, compare the gap between those two cards over a complete handoff: unequal card heights also mean unequal travel distances. Use a common travel unit or consistent row geometry in a future adaptation if the rows overlap.
