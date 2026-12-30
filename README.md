@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Separate decorative spacing from body dimensions
+
+[main.css](main.css) sets `body` to `height: 100vh` without resetting its margin; `.wrapper` has 100% height and width. In a future full-screen preview, inspect the body and wrapper boxes before changing the animation when a browser-default outer margin creates a thin border or vertical scrolling. Reset the body margin deliberately if edge-to-edge paint is intended.
