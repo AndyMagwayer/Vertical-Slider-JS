@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Distinguish object identity from primitive equality
+
+The Object card in [`index.html`](index.html) is a static object-literal example. A useful complementary console exercise is `({x: 1}) === ({x: 1})` (false) versus `const a = {x: 1}; const b = a; a === b` (true). The two expressions have equivalent property values but the first creates separate objects. In a future lesson revision, show identity separately from `typeof` and primitive classification.
