@@ -36,3 +36,7 @@ The undefined type
 The undefined type is a primitive type that has only one value undefined. By default, when a variable is declared but not initialized, it is assigned the value of undefined.
 
 Consider the following example:
+
+## Uninitialized declaration versus undeclared identifier
+
+The Undefined card in [index.html](index.html) displays `let arrayofNames`. It is static text rather than executable code. The useful distinction is between an initialized declaration whose value is undefined and an identifier that has not been declared. In a fresh console, try `let arrayofNames; arrayofNames === undefined` (true), then a different nonexistent identifier (ReferenceError). `typeof` on a nonexistent identifier instead returns `"undefined"`, so it is not a general declaration check. This complements the existing type examples.
